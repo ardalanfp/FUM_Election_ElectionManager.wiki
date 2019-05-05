@@ -1,0 +1,79 @@
+API Reference V1
+
+== creating an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>PUT</td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/election/update </td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td> <pre> {
+"id":"1",
+"name" : "election1",
+"startTime" : "2019-05-05T06:14:07.017+0000",
+"endTime" : "2019-05-06T06:14:07.017+0000" 
+ } </pre> </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+                <strong>200</strong> OK
+<pre>
+{
+  "message": "successful"
+}
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
+== editing an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>GET</td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/election/save </td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td> <pre> {
+"name" : "election1",
+"startTime" : "2019-05-05T06:14:07.017+0000",
+"endTime" : "2019-05-06T06:14:07.017+0000" 
+ } </pre> </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+                <strong>200</strong> OK
+<pre>
+{
+  "message": "successful"
+}
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+{empty} +
