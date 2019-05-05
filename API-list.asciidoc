@@ -93,11 +93,7 @@ API Reference V1
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td> electionId : Integer </td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -123,19 +119,15 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>GET</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td></td>
+            <td>/election/get</td>
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td>  electionId : Integer </td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -157,19 +149,11 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td> GET </td>
         </tr>
         <tr>
             <th>URL</th>
-            <td></td>
-        </tr>
-		<tr>
-            <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td>/election/all</td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -191,19 +175,15 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>GET</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td></td>
+            <td>/election/exists</td>
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td>  electionId : Integer </td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -233,11 +213,7 @@ API Reference V1
         </tr>
 		<tr>
             <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td>  electionId : Integer </td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -260,19 +236,11 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>GET</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td></td>
-        </tr>
-		<tr>
-            <th>Parameter Query</th>
-            <td> </td>
-        </tr>
-        <tr>
-            <th>Request Body</th>
-            <td> </td>
+            <td>/election/votes/increment</td>
         </tr>
         <tr>
             <th>Response OK</th>
