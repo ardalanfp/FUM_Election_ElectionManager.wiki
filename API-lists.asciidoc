@@ -8,7 +8,7 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>PUT</td>
+            <td>POST</td>
         </tr>
         <tr>
             <th>URL</th>
@@ -46,7 +46,7 @@ API Reference V1
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td>GET</td>
+            <td>PUT</td>
         </tr>
         <tr>
             <th>URL</th>
@@ -60,6 +60,44 @@ API Reference V1
 "startTime" : "2019-05-05T06:14:07.017+0000",
 "endTime" : "2019-05-06T06:14:07.017+0000" 
  } </pre> </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+                <strong>200</strong> OK
+<pre>
+{
+  "message": "successful"
+}
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
+== removing an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>GET</td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/election/remove </td>
+        </tr>
+		<tr>
+            <th>Parameter Query</th>
+            <td> </td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td> </td>
         </tr>
         <tr>
             <th>Response OK</th>
