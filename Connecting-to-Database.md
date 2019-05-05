@@ -1,0 +1,1 @@
+This module keeps track of the Election models by using a mysql database
