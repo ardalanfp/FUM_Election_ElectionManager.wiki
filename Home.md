@@ -4,4 +4,4 @@ This module is responsible for defining and managing elections and should be con
 
 
 In following section you can find the list of APIs that it contains.
-you can find more information about it [here](https://github.com/ardalanfp/FUM_Election_ElectionManager/wiki/API-lists)
+you can find more information about it [here](https://github.com/ardalanfp/FUM_Election_ElectionManager/wiki/API-lists).
