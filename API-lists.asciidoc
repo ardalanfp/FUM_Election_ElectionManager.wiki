@@ -251,4 +251,39 @@ API Reference V1
 </table>
 
 ++++
+
+== increment total vote number for an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td></td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td></td>
+        </tr>
+		<tr>
+            <th>Parameter Query</th>
+            <td> </td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td> </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+
+<pre>
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
 {empty} +
