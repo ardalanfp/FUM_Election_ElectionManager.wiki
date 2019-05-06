@@ -268,6 +268,16 @@ Sample Answer:
             <th>URL</th>
             <td>election/{electionId}/choices/save</td>
         </tr>
+     <tr>
+            <th>Request Body</th>
+            <td> 
+<pre>
+{
+	"choice" : "option1"
+}
+</pre>
+</td>
+        </tr>
         <tr>
             <th>Response OK</th>
             <td>
@@ -298,6 +308,15 @@ Sample Answer:
             <th>URL</th>
             <td>/elections/{electionId}/choices/{choiceId}/edit</td>
         </tr>
+<tr>
+            <th>Request Body</th>
+            <td> 
+<pre>
+{
+	"choice" : "option1"
+}
+</pre>
+</td>
         <tr>
             <th>Response OK</th>
             <td>
@@ -351,21 +370,27 @@ Sample Answer:
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>GET</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td></td>
+            <td>/elections/{electionId}/choices/all</td>
         </tr>
-		<tr>
-            <th>Parameter Query</th>
-            <td>  electionId : Integer </td>
-        </tr>
+
         <tr>
             <th>Response OK</th>
             <td>
-
+Sample Answer
 <pre>
+{
+  "data": [
+    {
+      "id": 2,
+      "choice": "option1"
+    }
+  ],
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -393,6 +418,9 @@ Sample Answer:
             <td>
 
 <pre>
+{
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
