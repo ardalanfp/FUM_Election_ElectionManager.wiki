@@ -1,5 +1,39 @@
 API Reference V1
 
+== Heartbeat ==
+This is used to check if the service is up.
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td>GET</td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/heartbeat</td>
+        </tr>
+        <tr>
+            <th>Request Body</th>
+            <td>empty</td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+                <strong>200</strong> OK
+            </td>
+        </tr>
+        <tr>
+            <th>Response ERROR</th>
+            <td>no response</td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
 == creating an election ==
 
 ++++
@@ -123,11 +157,7 @@ API Reference V1
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/get</td>
-        </tr>
-		<tr>
-            <th>Parameter Query</th>
-            <td>  electionId : Integer </td>
+            <td>/elections/{electionId}/get</td>
         </tr>
         <tr>
             <th>Response OK</th>
@@ -184,6 +214,87 @@ API Reference V1
 		<tr>
             <th>Parameter Query</th>
             <td>  electionId : Integer </td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+
+<pre>
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
+== creating a choice for an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td></td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/</td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+
+<pre>
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
+== editing a choice of an election ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td></td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/</td>
+        </tr>
+        <tr>
+            <th>Response OK</th>
+            <td>
+
+<pre>
+</pre>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+++++
+
+== removing a choice from an election  ==
+
+++++
+
+<table>
+    <tbody>
+        <tr>
+            <th>HTTP Method</th>
+            <td></td>
+        </tr>
+        <tr>
+            <th>URL</th>
+            <td>/</td>
         </tr>
         <tr>
             <th>Response OK</th>
