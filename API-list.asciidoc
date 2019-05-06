@@ -46,7 +46,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/save </td>
+            <td>/elections/save </td>
         </tr>
         <tr>
             <th>Request Body</th>
@@ -84,7 +84,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/update </td>
+            <td>/elections/update </td>
         </tr>
         <tr>
             <th>Request Body</th>
@@ -123,7 +123,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/remove </td>
+            <td>/elections/remove </td>
         </tr>
 		<tr>
             <th>Parameter Query</th>
@@ -162,8 +162,18 @@ This is used to check if the service is up.
         <tr>
             <th>Response OK</th>
             <td>
-
+Sample Answer :
 <pre>
+
+{
+  "data": {
+    "id": 1,
+    "name": "election2",
+    "startTime": "2019-05-05T06:14:07.000+0000",
+    "endTime": "2019-05-05T06:14:07.000+0000"
+  },
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -171,6 +181,7 @@ This is used to check if the service is up.
 </table>
 
 ++++
+
 == get all elections ==
 
 ++++
@@ -183,13 +194,25 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/all</td>
+            <td>/elections/all</td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
+Sample Answer:
 <pre>
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "election2",
+      "startTime": "2019-05-05T06:14:07.000+0000",
+      "endTime": "2019-05-05T06:14:07.000+0000"
+    }
+  ],
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -209,7 +232,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/exists</td>
+            <td>/elections/exists</td>
         </tr>
 		<tr>
             <th>Parameter Query</th>
@@ -220,6 +243,9 @@ This is used to check if the service is up.
             <td>
 
 <pre>
+{
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -236,17 +262,20 @@ This is used to check if the service is up.
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>POST</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td>/</td>
+            <td>election/{electionId}/choices/save</td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
 <pre>
+{
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -263,17 +292,20 @@ This is used to check if the service is up.
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>PUT</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td>/</td>
+            <td>/elections/{electionId}/choices/{choiceId}/edit</td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
 <pre>
+{
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -290,17 +322,20 @@ This is used to check if the service is up.
     <tbody>
         <tr>
             <th>HTTP Method</th>
-            <td></td>
+            <td>GET</td>
         </tr>
         <tr>
             <th>URL</th>
-            <td>/</td>
+            <td>/elections/{electionId}/choices/{choiceId}/remove</td>
         </tr>
         <tr>
             <th>Response OK</th>
             <td>
 
 <pre>
+{
+  "message": "successful"
+}
 </pre>
             </td>
         </tr>
@@ -351,7 +386,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/election/votes/increment</td>
+            <td>/elections/votes/increment</td>
         </tr>
         <tr>
             <th>Response OK</th>
