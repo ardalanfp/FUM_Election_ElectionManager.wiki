@@ -123,11 +123,7 @@ This is used to check if the service is up.
         </tr>
         <tr>
             <th>URL</th>
-            <td>/elections/remove </td>
-        </tr>
-		<tr>
-            <th>Parameter Query</th>
-            <td> electionId : Integer </td>
+            <td>/elections/{electionId}/remove </td>
         </tr>
         <tr>
             <th>Response OK</th>
