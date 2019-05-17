@@ -6,6 +6,6 @@ This modules uses a MySQL database for this mean and you can find more informati
 
 
 In following section you can find the list of APIs that it contains.
-you can find more information about it [here](https://github.com/ardalanfp/FUM_Election_ElectionManager/wiki/API-lists).
+you can find more information about it [here](https://github.com/ardalanfp/FUM_Election_ElectionManager/wiki/API-list).
 
 This module have been dockerized in this  [repository](https://hub.docker.com/r/ardalanfp/fum_election_electionmanager). it uses the port 8080 itself (it is specified in the application.properties file), however when deploying you can bind any other port to the container running it.
